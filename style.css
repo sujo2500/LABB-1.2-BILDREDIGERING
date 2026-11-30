@@ -144,6 +144,7 @@ footer {
     margin: auto;
     background-color: var(--gold);
     bottom: 0%;
+    padding: 2%;
     left: 0%;
     width: 100%;
 }
