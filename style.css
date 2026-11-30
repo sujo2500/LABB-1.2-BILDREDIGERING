@@ -1,4 +1,6 @@
-:root {
+@media screen {
+    
+}:root {
     color-scheme: light;
     --ink: #000;
     --paper: #fff;
@@ -91,16 +93,20 @@ header {
 /* Hero */
 .hero {
     display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 3rem;
+    flex-direction: column;
+    text-align: center;
+    align-items: center; 
+    gap: 3%;
     max-width: 70rem;
     margin: 0 auto;
-    padding-top: 10%;
+    padding: 5%;
 }
 
 .hero > div {
+    display: flex;
+    columns: auto;
     flex: 1;
+    gap: 5%;
 }
 
 .hero h1 {
@@ -137,6 +143,10 @@ footer {
     padding: 1rem 2rem;
     background-color: var(--gold);
     box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+    position:fixed;
+    bottom: 0%;
+    left: 0%;
+    width: 100%;
 }
 
 footer nav {
@@ -151,7 +161,6 @@ footer p {
 /* Gallery */
 .image-grid {
     display: grid;
-    grid-template-columns: 1fr fr 1fr;
     justify-content: center;
     gap: 1rem;
     padding: 2rem;
@@ -170,6 +179,10 @@ p.text {
     border-radius: 5%;
 }
 
+h3 {
+    display: flex;
+    justify-content: center;
+}
 /* About */
 #me {
     display: flex;
@@ -220,6 +233,8 @@ p.text {
     footer {
         flex-direction: column;
         text-align: center;
+        bottom: 0;
+        position: fixed;
     }
 }
 
